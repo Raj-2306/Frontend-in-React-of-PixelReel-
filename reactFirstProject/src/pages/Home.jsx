@@ -2,7 +2,12 @@ import React from 'react'
 import MovieCard from '../components/MovieCard.jsx'
 
 
-const Home = () => {
+const Home = ({movies}) => {
+
+  {movies.map((movie) => (
+  <MovieCard key={movie.id} movie={movie} />
+))}
+
   return (
     <div className='pl-3 pt-2 flex flex-col'>
       <div className=''>

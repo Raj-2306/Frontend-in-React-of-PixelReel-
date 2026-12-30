@@ -71,8 +71,8 @@ useEffect(() =>{
           {movies.length > 0 && ( //home page
             <section className="grid p-10 gap-4 md:grid-cols-7">
               {movies.map((movie) => (
-                <MovieCard key={movie.id} movie={movie} />
-              ))}
+  <MovieCard key={movie.id} movie={movie} />
+))}
 
 
 
@@ -80,7 +80,7 @@ useEffect(() =>{
           )}
           <Routes>
             <Route path="/" element={<Intro />} />
-            <Route path="/home" element={<Home />} />
+            <Route path="/home" element={<Home movies={movies} />} />
             <Route path="/movies" element={<Movies />} />
             <Route path="/tvseries" element={<TVSeries />} />
             <Route path="/profile" element={<Profile />} />
